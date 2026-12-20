@@ -1,5 +1,7 @@
 # Aplikasi Kasir
 
+**Demo:** http://kasirkutugassmk.ct.ws
+
 Aplikasi kasir sederhana berbasis web (PHP + MySQL) untuk mengelola menu, pesanan, dan transaksi.
 
 ## Cara menjalankan
